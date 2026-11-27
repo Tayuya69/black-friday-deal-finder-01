@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="36 real Black Friday deals across 6 stores, each price checked on Nov 27, 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">BLACK FRIDAY · NOV 27, 2026</p>
+    <h1><a href="#/">Bargain Beacon</a></h1>
+    <p class="tagline">Real Black Friday deals, checked today — with an honest verdict on each one.</p>
+    <p class="stats" id="stats"></p>
+  </div>
+</header>
+<section class="controls wrap" aria-label="Search and filter deals">
+  <label>Search <input id="search" type="search" placeholder="Try “airpods”, “tv”, “watch”…" autocomplete="off"></label>
+  <label>Category <select id="category"><option value="">All categories</option></select></label>
+  <label>Store <select id="store"><option value="">All stores</option></select></label>
+  <label>Min. discount <select id="discount"><option value="">Any discount</option><option value="20">20% or more</option><option value="30">30% or more</option><option value="40">40% or more</option><option value="50">50% or more</option></select></label>
+  <label>Verdict <select id="verdict"><option value="">Any verdict</option><option value="new-low">New low</option><option value="strong">Strong price</option><option value="modest">Modest cut</option></select></label>
+  <label>Sort by <select id="sort"><option value="discount">Biggest discount</option><option value="saving">Biggest $ saving</option><option value="price-asc">Lowest price</option><option value="price-desc">Highest price</option><option value="name">Name A–Z</option></select></label>
+  <button id="clear" type="button">Clear filters</button>
+</section>
+<p class="count wrap" id="count"></p>
+<main id="app" class="wrap"></main>
+<footer class="wrap">
+  <p><strong>How we check.</strong> Every price on this page was read on Friday, November 27, 2026 (about 1:30 PM WIB) from the deals source named on each card, which names the store selling it. The discount is always computed from the two prices shown. “New low” means the lowest price the source had tracked; “strong price” means a real cut worth acting on; “modest cut” means the discount is small and the usual price may have been lower before.</p>
+  <p>Prices move all day on Black Friday — always check the store page before you buy. Bargain Beacon is an independent deal finder; store names belong to their owners.</p>
+</footer>
+</body>
+</html>
